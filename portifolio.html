@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Niteesh Kumar — Portfolio</title>
+  <style>
+    :root{
+      --bg:#ffffff; --text:#0f1724; --muted:#64748b; --accent:#111827;
+      --card:#f8fafc; --border:#e6eef6;
+      --radius:12px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    .container{max-width:1000px;margin:32px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand h1{margin:0;font-size:22px}
+    .brand p{margin:2px 0 0;color:var(--muted);font-size:14px}
+    nav a{margin-left:12px;text-decoration:none;color:var(--accent);font-size:14px}
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:28px}
+    .hero .left{flex:1;min-width:260px}
+    .hero h2{margin:0;font-size:28px}
+    .hero p{color:var(--muted);margin-top:12px}
+    .buttons{margin-top:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;border:1px solid var(--border);text-decoration:none;font-size:14px;margin-right:8px}
+    .btn-primary{background:#fff}
+    .profile{width:120px;height:120px;border-radius:12px;background:#f1f5f9;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .profile img{width:100%;height:100%;object-fit:cover}
+
+    section{margin-top:28px}
+    .card{background:var(--card);padding:14px;border-radius:10px;border:1px solid var(--border)}
+    .projects .item{padding:12px;border-radius:8px;border:1px solid var(--border);background:#fff;margin-bottom:10px}
+    .grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:10px}
+    .skill{padding:8px;border-radius:8px;border:1px solid var(--border);text-align:center;font-size:14px;background:#fff}
+    footer{margin-top:36px;padding-top:12px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive tweaks */
+    @media (max-width:640px){
+      header{flex-direction:column;align-items:flex-start}
+      nav{margin-top:8px}
+      .hero{align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Niteesh Kumar Parangavuru</h1>
+        <p>Aspiring Python Full Stack Developer</p>
+      </div>
+
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="resume_1.pdf" download>Download Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="left">
+          <h2>Hi — I’m Niteesh.</h2>
+          <p>Motivated and quick-learning fresher aiming to start a career as a Python Full Stack Developer. Skilled in developing responsive web applications using Python and modern web technologies. Strong foundation in databases and collaborative software development.</p>
+
+          <div class="buttons">
+            <a class="btn" href="mailto:niteeshcse@gmail.com">niteeshcse@gmail.com</a>
+            <a class="btn" href="https://github.com/Niteesh0718" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn" href="http://www.linkedin.com/in/niteesh-kumar-210855225" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="profile">
+          <!-- Replace profile.jpg with your own file -->
+          <img src="profile.jpg" alt="Profile image">
+        </div>
+      </section>
+
+      <section id="projects">
+        <h3>Projects</h3>
+        <div class="projects" style="margin-top:10px">
+          <div class="item">
+            <strong>Deep Learning Based Face Morphing Detection</strong>
+            <p style="color:var(--muted);margin:8px 0 0;font-size:14px">
+              Designed and implemented a face morphing detection system. Extracted deep spatial features to distinguish between genuine and morphed facial images. Achieved 92% classification accuracy and improved detection reliability.
+            </p>
+            <p style="margin-top:8px"><a href="#" class="btn">View on GitHub</a></p>
+          </div>
+
+          <div class="item">
+            <strong>Travel Destination Website</strong>
+            <p style="color:var(--muted);margin:8px 0 0;font-size:14px">
+              Built a dynamic travel website showcasing popular tourist destinations in India with categories like beaches, mountains and hill stations using HTML, CSS and JavaScript.
+            </p>
+            <p style="margin-top:8px"><a href="#" class="btn">View site</a></p>
+          </div>
+
+          <div class="item">
+            <strong>Responsive Restaurant Website (Food Munch)</strong>
+            <p style="color:var(--muted);margin:8px 0 0;font-size:14px">
+              Created a responsive restaurant website using HTML, CSS, JavaScript and Bootstrap focused on cross-device compatibility and interactive UI.
+            </p>
+            <p style="margin-top:8px"><a href="#" class="btn">View site</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h3>Skills</h3>
+        <div class="grid-4">
+          <div class="skill">Python</div>
+          <div class="skill">HTML &amp; CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">Bootstrap</div>
+          <div class="skill">MySQL</div>
+          <div class="skill">Git &amp; GitHub</div>
+          <div class="skill">VS Code</div>
+        </div>
+      </section>
+
+      <section id="education">
+        <h3>Education</h3>
+        <div class="card" style="margin-top:10px">
+          <strong>B.Tech</strong>
+          <div style="color:var(--muted);margin-top:6px;font-size:14px">
+            Dr MGR Education and Research Institute, Chennai — 2021–2025<br>
+            CGPA: 8.2
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Contact</h3>
+        <div class="card" style="margin-top:10px">
+          <div style="font-size:14px;color:var(--muted)">
+            Email: <a href="mailto:niteeshcse@gmail.com">niteeshcse@gmail.com</a><br>
+            Phone: +91 89199 420990
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Niteesh Kumar — Built with HTML
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
